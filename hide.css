@@ -1,2 +1,5 @@
-/* Gmail's left-nav row (div.aim) whose item has the "AI Inbox" tooltip. */
-div.aim:has(> div.TO[data-tooltip="AI Inbox"]) { display: none !important; }
+/* Gmail's AI Inbox sidebar row: an onramp container whose button carries the "AI Inbox" action,
+   plus the aria-hidden label Gmail renders right after it. Hiding the container also removes
+   the button's 48px touch target that overlapped Inbox and Starred. */
+div[data-rp-onramp-container]:has([data-action-behavior*='"AI Inbox"']),
+div[data-rp-onramp-container]:has([data-action-behavior*='"AI Inbox"']) + div[aria-hidden="true"] { display: none !important; }
