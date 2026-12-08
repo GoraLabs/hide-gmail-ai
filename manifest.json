@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Gmail AI Inbox",
+  "version": "1.0",
+  "description": "Hides the AI Inbox row in Gmail's left sidebar.",
+  "content_scripts": [{ "matches": ["https://mail.google.com/*"], "css": ["hide.css"] }]
+}
