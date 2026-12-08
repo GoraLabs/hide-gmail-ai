@@ -1,2 +1,2 @@
-/* Gmail's left-nav row (div.aim) whose item has the "AI Inbox" tooltip, plus the item itself as a fallback. */
-.aim:has([data-tooltip="AI Inbox"]), [data-tooltip="AI Inbox"] { display: none !important; }
+/* Gmail's left-nav row (div.aim) whose item has the "AI Inbox" tooltip. */
+div.aim:has(> div.TO[data-tooltip="AI Inbox"]) { display: none !important; }
